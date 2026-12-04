@@ -1,10 +1,15 @@
-import React from 'react'
-
+import { BrowserRouter,  Routes, Route } from "react-router-dom";
+import Attendence from "./pages/attendence";
 const App = () => {
+ 
+
   return (
-    <div>
-        adil khan mandan
-    </div>
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Attendence />} />
+      </Routes>
+    </BrowserRouter>
+    
   )
 }
 
