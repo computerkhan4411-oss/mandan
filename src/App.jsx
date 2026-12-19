@@ -1,16 +1,13 @@
-import { BrowserRouter,  Routes, Route } from "react-router-dom";
-import Attendence from "./pages/attendence";
-const App = () => {
- 
+import { BrowserRouter, Routes, Route } from "react-router-dom";
 
+const App = () => {
   return (
     <BrowserRouter>
       <Routes>
-        <Route path="/" element={<Attendence />} />
+        <Route path="/" element={<Registration />} />
       </Routes>
     </BrowserRouter>
-    
-  )
-}
+  );
+};
 
-export default App
+export default App;
