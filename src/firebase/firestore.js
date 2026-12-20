@@ -1,17 +1,17 @@
 // Import the functions you need from the SDKs you need
 import { initializeApp } from "firebase/app";
-import { getFirestore  } from "firebase/firestore";
+import { getFirestore } from "firebase/firestore";
 // TODO: Add SDKs for Firebase products that you want to use
 // https://firebase.google.com/docs/web/setup#available-libraries
 
 // Your web app's Firebase configuration
 const firebaseConfig = {
-  apiKey: "AIzaSyB_-RXyWS5mrHQQUrwgF3-B0GxSI0O127o",
-  authDomain: "like-share-khan.firebaseapp.com",
-  projectId: "like-share-khan",
-  storageBucket: "like-share-khan.firebasestorage.app",
-  messagingSenderId: "268503541232",
-  appId: "1:268503541232:web:3f632ad003da0f65752935"
+  apiKey: "AIzaSyCg2pBhcmvr-f7AQ4R6F9Eo6t4QlUMRAic",
+  authDomain: "offer-1144.firebaseapp.com",
+  projectId: "offer-1144",
+  storageBucket: "offer-1144.firebasestorage.app",
+  messagingSenderId: "309219065357",
+  appId: "1:309219065357:web:f9b71be511f4efc0231f44"
 };
 
 // Initialize Firebase

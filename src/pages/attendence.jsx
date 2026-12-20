@@ -1,42 +1,33 @@
 import React from 'react'
-import { useState } from 'react'
-import {collection, addDoc} from 'firebase/firestore'
+import { collection } from 'firebase/firestore'
 import { db } from '../firebase/firestore'
+import { addDoc } from 'firebase/firestore'
 
 const attendence = () => {
-   let [formdata, setFormdata] = useState({
-      email: "",
-      password:"",
-    })
-    
+
+
   return (
-   <div>
-
     <div>
-      
-  
-          <input 
-           onChange={function(event) {
-            setFormdata({...formdata, email: event.target.value})
-          }}   
+      <button
+      onClick={async () => {
+        let data = {
+          name: "adil khan ",
+          rollno: "12",
+          subject: "devolopment",
+        }
+        console.log(data)
 
-           type="text" placeholder="Enter text here..."
-         
-          />
-  
-          <button
-           onClick={async function() {
-            let collectionVariable = collection(db, "users")
-            await addDoc(collectionVariable, formdata)
-          }}>Submit</button>
-  
-  
-          <button>click me</button>
-  
-  
-  </div>
-      </div>
-    )
-  }
-  
+      let datasend = collection(db, "new")
+      await addDoc(datasend, data)
+
+
+      }}>
+
+        click me
+
+      </button>
+    </div>
+  )
+}
+
 export default attendence
